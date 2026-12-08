@@ -41,7 +41,7 @@
     "dotenv": "^8.2.0",
     "draft-js": "^0.11.7",
     "easy-peasy": "^5.0.4",
-    "echarts": "^5.4.2",
+    "echarts": "^6.0.0",
     "echarts-gl": "^2.0.9",
     "echarts-stat": "^1.2.0",
     "grunt": "^1.6.1",
