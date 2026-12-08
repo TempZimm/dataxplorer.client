@@ -34,7 +34,7 @@
     "@types/react-copy-to-clipboard": "^5.0.1",
     "@types/react-router-hash-link": "^2.4.0",
     "auth0-js": "^9.23.3",
-    "axios": "0.24.0",
+    "axios": "0.33.0",
     "css-mediaquery": "^0.1.2",
     "d3-hierarchy": "^3.1.2",
     "detect-it": "^4.0.1",
